@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CheckCivics — US Citizenship &amp; Civics Test Study App</title>
+  <meta name="description" content="Study offline for the 2025 (128 questions) and 2008 (100 questions) U.S. citizenship civics test, 65/20 special consideration, spoken mock interviews, and English reading &amp; writing. One-time $9.99 purchase, no ads, no subscription." />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <style>
+    :root {
+      --bg: #F6F8FB;
+      --surface: #FFFFFF;
+      --navy: #162E54;
+      --navy-dark: #152542;
+      --navy-soft: #E9EEF6;
+      --ink: #132030;
+      --sub: #526273;
+      --line: #D8E0E8;
+      --green: #1B6B44;
+      --green-soft: #E9F5EE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; color: var(--navy); }
+    .brand img { width: 38px; height: 38px; border-radius: 9px; display: block; }
+    .nav-links { display: flex; gap: 20px; font-weight: 600; font-size: 15px; }
+    .hero {
+      padding: 56px 0 44px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; padding: 36px 0 28px; }
+      .phone { max-width: 300px; margin: 0 auto; }
+    }
+    .pill {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 40px; line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.02em; }
+    @media (max-width: 600px) { h1 { font-size: 32px; } }
+    .lead { font-size: 18px; color: var(--sub); margin: 0 0 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.94; }
+    .btn-light { background: var(--surface); color: var(--navy); border: 1px solid var(--line); }
+    .note { font-size: 13px; color: var(--sub); }
+    .phone {
+      background: var(--navy-dark);
+      padding: 12px;
+      border-radius: 34px;
+      box-shadow: 0 22px 48px rgba(19, 32, 48, 0.18);
+    }
+    .phone img { width: 100%; height: auto; border-radius: 24px; display: block; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin: 20px 0 44px;
+    }
+    @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h2 { font-size: 18px; margin: 0 0 8px; color: var(--navy); }
+    .card p { font-size: 14.5px; color: var(--sub); margin: 0; }
+    .banner {
+      background: var(--navy-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 44px;
+    }
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 28px 0;
+      font-size: 13.5px;
+      color: var(--sub);
+    }
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon.png" alt="CheckCivics icon" />
+        <span>CheckCivics</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="pill">$9.99 One-Time &middot; Offline &middot; No Ads or Subscriptions</span>
+        <h1>Calm, complete prep for the U.S. Citizenship Test.</h1>
+        <p class="lead">
+          Study both official public-domain USCIS civics lists &mdash; the <strong>2025 Test (128 questions)</strong> and the <strong>2008 Test (100 questions)</strong>, including 65/20 mode, spoken mock interviews, English reading &amp; writing, and local officials for all 50 states, D.C., and 5 U.S. territories.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="./support.html">Get Help &amp; FAQ</a>
+          <a class="btn btn-light" href="./privacy.html">Data Not Collected</a>
+        </div>
+        <p class="note">Pay once. No account required. Your ZIP code and study progress never leave your device.</p>
+      </div>
+      <div class="phone">
+        <img src="./assets/preview-home.webp" alt="CheckCivics iPhone dashboard screenshot" />
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Both Official Civics Lists</h2>
+        <p>Covers all 128 questions for Form N-400 filed on or after Oct 20, 2025, and all 100 questions for applications filed before Oct 20, 2025 &mdash; plus one-tap 65/20 starred-question mode.</p>
+      </div>
+      <div class="card">
+        <h2>Realistic Oral Mock Interviews</h2>
+        <p>Practice speaking answers out loud with device US-English read-aloud and exact official early-stop rules (stop at 12 right / 9 wrong on 2025; 6 right / 5 wrong on 2008 &amp; 65/20).</p>
+      </div>
+      <div class="card">
+        <h2>Local Officials &amp; Auto Date Switches</h2>
+        <p>Your senators, representative, governor, and state capital &mdash; across all 50 states, D.C., and 5 U.S. territories &mdash; with built-in offline inauguration switches and ZIP lookup.</p>
+      </div>
+      <div class="card">
+        <h2>English Reading &amp; Writing</h2>
+        <p>Official USCIS reading &amp; writing vocabulary cards, spoken dictation sentences, and clear spelling feedback so you prepare for every part of the interview.</p>
+      </div>
+      <div class="card">
+        <h2>24-Hour Spaced Review</h2>
+        <p>Missed questions return after a real 24-hour memory check, with an honest readiness range that unlocks only after you prove genuine recall.</p>
+      </div>
+      <div class="card">
+        <h2>100% Offline &amp; Private</h2>
+        <p>Zero ads, zero trackers, zero servers, and no login. Works on planes, trains, and commutes. Read-aloud never speaks text you type manually.</p>
+      </div>
+    </section>
+
+    <section class="banner">
+      <strong>Independent Study Tool &amp; Public-Domain Sources:</strong> CheckCivics is an independent study app and is <strong>not affiliated with, endorsed by, or connected to USCIS, DHS, or any U.S. government agency</strong>. Civics questions, accepted answers, and English vocabulary come from public-domain U.S. federal materials (<a href="https://www.uscis.gov/citizenship/find-study-materials-and-resources" rel="noopener">uscis.gov</a>, 17 U.S.C. &sect;&nbsp;105). Congressional and ZIP-district reference data comes from <a href="https://www.senate.gov/senators/" rel="noopener">senate.gov</a>, <a href="https://clerk.house.gov/" rel="noopener">clerk.house.gov</a>, and the U.S. Census Bureau.
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <div>&copy; 2026 Konstandinos Ghitzias &middot; CheckCivics</div>
+      <div>
+        <a href="mailto:support@checkcivics.com">support@checkcivics.com</a> &middot;
+        <a href="./support.html">Support</a> &middot;
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
